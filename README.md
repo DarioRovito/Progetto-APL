@@ -34,6 +34,6 @@ Per utilizzare il progetto, assicurati di avere installato:
 ## Installazione e Avvio
 1. **Clonare il repository:**
    ```bash
-   git clone https://github.com/MassiFino/Progetto-APL
+   git clone https://github.com/DarioRovito/Progetto-APL
 2. **Avvio dei servizi**
    docker-compose up -d
