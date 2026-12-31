@@ -1,39 +1,43 @@
 # BookRoom
 
-## Descrizione
-BookRoom è una piattaforma per la prenotazione di stanze in hotel, pensata per semplificare l'esperienza sia per gli utenti che per i gestori di strutture. Gli utenti possono:
-- Cercare hotel tramite filtri avanzati (location, date, numero di ospiti, servizi, ecc.)
-- Prenotare stanze e visualizzare lo storico delle prenotazioni nel proprio profilo
-- Accedere a grafici interattivi per monitorare le spese
-- Lasciare recensioni e ricevere notifiche su offerte speciali
+## Description
 
-Per i gestori, BookRoom offre:
-- Creazione e gestione delle schede degli hotel
-- Monitoraggio delle prenotazioni e aggiornamento in tempo reale di disponibilità e tariffe
-- Sistema di notifiche via e-mail per rimanere aggiornati
+BookRoom is a hotel room booking platform designed to simplify the experience for both guests and property managers.
 
-Inoltre, entrambi i gruppi possono beneficiare di un sistema di accumulo punti, che incentiva l'utilizzo della piattaforma offrendo vantaggi esclusivi.
+**Users can:**
+- Search for hotels using advanced filters (location, dates, number of guests, amenities, etc.)
+- Book rooms and view their booking history in their profile
+- Access interactive charts to track their expenses
+- Leave reviews and receive notifications about special offers
 
-## Caratteristiche
-- **Ricerca avanzata:** Filtri per location, date, numero di ospiti e servizi.
-- **Prenotazioni:** Possibilità di prenotare stanze in tempo reale.
-- **Gestione profilo:** Visualizzazione dello storico prenotazioni e delle recensioni.
-- **Notifiche:** Avvisi su offerte speciali e aggiornamenti via e-mail.
-- **Sistema punti:** Accumulo e utilizzo di punti per ottenere sconti e vantaggi esclusivi.
-- **Gestione strutture:** Interfaccia dedicata per i gestori per creare e aggiornare schede hotel.
+**For managers, BookRoom offers:**
+- Creation and management of hotel listings
+- Booking monitoring and real-time updates for availability and rates
+- Email notification system to stay up to date
 
-## Requisiti
-Per utilizzare il progetto, assicurati di avere installato:
-- **Docker**: Per creare e gestire i container dei microservizi.
-- **Docker Compose**: Per orchestrare i container.
-- **Python**: Per eseguire i microservizi basati su FastAPI.
-- **Go**: Per i microservizi sviluppati in Go.
-- **FastAPI**: Per costruire l'API.
-- **MySQL**: Per il database.
+Additionally, both groups benefit from a loyalty points system that encourages platform usage by offering exclusive perks.
 
-## Installazione e Avvio
-1. **Clonare il repository:**
+## Features
+
+- **Advanced Search:** Filters for location, dates, number of guests, and amenities.
+- **Bookings:** Real-time room reservation capabilities.
+- **Profile Management:** View booking history and reviews.
+- **Notifications:** Alerts for special offers and email updates.
+- **Points System:** Earn and redeem points for discounts and exclusive benefits.
+- **Property Management:** Dedicated interface for managers to create and update hotel listings.
+
+## Prerequisites
+
+To run this project, make sure you have the following installed:
+- **Docker:** To create and manage microservice containers.
+- **Docker Compose:** To orchestrate the containers.
+- **Python:** To run FastAPI-based microservices.
+- **Go:** For microservices developed in Go.
+- **FastAPI:** To build the API.
+- **MySQL:** For the database.
+
+## Installation and Setup
+
+1. Clone the repository:
    ```bash
-   git clone https://github.com/DarioRovito/Progetto-APL
-2. **Avvio dei servizi**
-   docker-compose up -d
+   git clone [https://github.com/DarioRovito/Progetto-APL](https://github.com/DarioRovito/Progetto-APL)
